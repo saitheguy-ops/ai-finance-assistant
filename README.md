@@ -2,8 +2,6 @@
 
 A chat assistant for researching stocks, plus a paper-trading portfolio. You can ask "how did NVDA do this month?", compare stocks, or say "buy 10 TSLA" with $100,000 of fake money. Prices and charts come from real market data.
 
-This is an educational project, not financial advice. It only paper trades and never places real trades.
-
 | Chat | Portfolio | Mobile |
 | --- | --- | --- |
 | ![Jarvis chat](docs/screenshots/chat.png) | ![Paper portfolio](docs/screenshots/portfolio.png) | <img src="docs/screenshots/mobile-chat.png" alt="Chat on a phone in dark mode" width="220"> |
@@ -56,7 +54,3 @@ To deploy, import the repo on [Vercel](https://vercel.com/new) and click Deploy.
 Next.js 16, React 19, TypeScript, Tailwind CSS, Recharts, SWR, Zod, Anthropic SDK, yahoo-finance2, Vitest, Playwright and GitHub Actions.
 
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains how the pieces fit together.
-
-## Disclaimer
-
-For learning only. This isn't investment advice, it isn't affiliated with Yahoo or Anthropic, and the data may be delayed or wrong.
